@@ -3,6 +3,7 @@ export type Puzzle = {
   category: string;
   image: string;
   answer: string;
+  acceptedAnswers?: string[];
 };
 
 export const puzzles: Puzzle[] = [
@@ -53,6 +54,7 @@ export const puzzles: Puzzle[] = [
     category: "Landmarks",
     image: "/images/statue_of_liberty.jpg",
     answer: "statue of liberty",
+    acceptedAnswers: ["the statue of liberty", "lady liberty"],
   },
   {
     id: 9,

@@ -1,3 +1,4 @@
+import type { Puzzle } from "../data/puzzles";
 
 export function getDailyPuzzle(
   puzzles: Puzzle[],

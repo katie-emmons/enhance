@@ -1,5 +1,6 @@
 import PixelatedImage from "./PixelatedImage";
 import type { Puzzle } from "../data/puzzles";
+import { isCorrectGuess } from "../utils/answerMatching";
 
 type PlayingScreenProps = {
   puzzle: Puzzle;
@@ -37,6 +38,20 @@ function PlayingScreen({
   onGiveUp,
 }: PlayingScreenProps) {
 
+  const handleGuess = () => {
+  if (puzzleStatus !== "playing") {
+    return;
+  }
+
+  if (isCorrectGuess(guess, puzzle)) {
+    setMessage("🎉 Correct!");
+    setPuzzleStatus("solved");
+    onCorrectAnswer();
+  } else {
+    setMessage("❌ Try again!");
+  }
+};
+
   return (
   <>
     <PixelatedImage
@@ -48,18 +63,23 @@ function PlayingScreen({
     <p>Score: {score}</p>
 
     <input
-      type="text"
-      placeholder="Who or what is this?"
-      value={guess}
-      onChange={(e) => setGuess(e.target.value)}
-      style={{
-        padding: "10px",
-        width: "250px",
-        fontSize: "16px",
-        borderRadius: "8px",
-        border: "1px solid #ccc",
-      }}
-    />
+  type="text"
+  placeholder="Who or what is this?"
+  value={guess}
+  onChange={(e) => setGuess(e.target.value)}
+  onKeyDown={(event) => {
+    if (event.key === "Enter") {
+      handleGuess();
+    }
+  }}
+  style={{
+    padding: "10px",
+    width: "250px",
+    fontSize: "16px",
+    borderRadius: "8px",
+    border: "1px solid #ccc",
+  }}
+/>
 
     <div
   style={{
@@ -69,33 +89,21 @@ function PlayingScreen({
 >
   <button
   disabled={puzzleStatus !== "playing"}
-  onClick={() => {
-    const normalizedGuess = guess.trim().toLowerCase();
-
-    if (normalizedGuess === puzzle.answer) {
-      setMessage("🎉 Correct!");
-      setPuzzleStatus("solved");
-      onCorrectAnswer();
-    } else {
-      setMessage("❌ Try again!");
-    }
-  }}
+  onClick={handleGuess}
 >
   Guess
 </button>
   {level < 5 && (
   <button
-  disabled={message.startsWith("🎉")}
+    disabled={puzzleStatus !== "playing"}
     onClick={() => {
-      if (level < 5) {
-        setLevel(level + 1);
-        setScore(score - 200);
-      }
+      setLevel(level + 1);
+      setScore(score - 200);
     }}
   >
     Enhance
   </button>
-  )}
+)}
   {level === 5 && puzzleStatus === "playing" && (
   <button onClick={onGiveUp}>
     Give Up
