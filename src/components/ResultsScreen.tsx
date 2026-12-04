@@ -1,9 +1,13 @@
+import { useState } from "react";
+import { generateShareText } from "../utils/shareResults";
+
 type ResultsScreenProps = {
   scores: Record<string, number>;
   totalScore: number;
   maxScore: number;
   totalCategories: number,
   correctAnswers: number,
+  challengeDate: string;
 };
 
 function ResultsScreen({
@@ -12,7 +16,21 @@ function ResultsScreen({
   maxScore,
   totalCategories,
   correctAnswers,
-}: ResultsScreenProps) {
+  challengeDate,
+}: ResultsScreenProps){
+  const [shareMessage, setShareMessage] = useState("");
+
+  const handleShare = async () => {
+    const shareText = generateShareText(scores, challengeDate);
+
+    try {
+      await navigator.clipboard.writeText(shareText);
+      setShareMessage("Copied to clipboard!");
+    } catch (error) {
+      console.error("Failed to copy results:", error);
+      setShareMessage("Unable to copy results.");
+    }
+  };
   return (
   <div
     style={{
@@ -129,11 +147,22 @@ function ResultsScreen({
     {totalScore.toLocaleString()}
   </h2>
 
-  <p style={{ margin: 0, color: "#666" }}>
+    <p style={{ margin: 0, color: "#666" }}>
     out of {maxScore.toLocaleString()}
   </p>
 </div>
 </div>
+
+    <button onClick={handleShare}>
+      Share Results
+    </button>
+
+    {shareMessage && (
+      <p style={{ textAlign: "center", margin: 0 }}>
+        {shareMessage}
+      </p>
+    )}
+
     </div>
     </div>
   );

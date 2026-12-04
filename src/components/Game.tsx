@@ -140,6 +140,7 @@ const onStartNewChallenge = () => {
       maxScore={maxScore}
       correctAnswers={correctAnswers}
       totalCategories={categories.length}
+      challengeDate={challengeDate}
     />
   );
 }
