@@ -16,57 +16,53 @@ function HomeScreen({
   onViewResults,
 }: HomeScreenProps) {
   return (
-    <div
-      style={{
-        minHeight: "100vh",
-        display: "flex",
-        flexDirection: "column",
-        justifyContent: "center",
-        alignItems: "center",
-        fontFamily: "Arial, sans-serif",
-        gap: "20px",
-      }}
-    >
-      <h1>ENHANCE</h1>
-
+    <>
       <PixelatedImage
         image="/images/elephant.jpg"
         level={1}
       />
 
-      <h2>Identify the image</h2>
-
-      <h3>Today's Challenge</h3>
-
-      <div
-        style={{
-          display: "flex",
-          flexDirection: "column",
-          gap: "10px",
-        }}
-      >
-        {categories.map((category) => {
-          const completed = scores[category] !== undefined;
-
-          return (
-            <button
-              key={category}
-              disabled={completed}
-              onClick={() => onSelectCategory(category)}
-            >
-              {completed
-                ? `✓ ${category} — ${scores[category]}`
-                : category}
-            </button>
-          );
-        })}
+      <div className="home-intro">
+        <h2>Identify the image.</h2>
+        <p>
+          Guess the image before it becomes clear.
+          The fewer enhancements you need, the more
+          points you earn.
+        </p>
       </div>
-      {allCategoriesComplete && (
-  <button onClick={onViewResults}>
-    View Results
-  </button>
-)}
-    </div>
+
+      <section className="daily-challenge">
+        <h3>Today's Challenge</h3>
+
+        <div className="category-list">
+          {categories.map((category) => {
+            const completed = scores[category] !== undefined;
+
+            return (
+              <button
+                key={category}
+                className="button button-primary"
+                disabled={completed}
+                onClick={() => onSelectCategory(category)}
+              >
+                {completed
+                  ? `${scores[category] > 0 ? "✓" : "✕"} ${category} — ${scores[category]}`
+                  : category}
+              </button>
+            );
+          })}
+        </div>
+
+        {allCategoriesComplete && (
+          <button
+            className="button button-secondary"
+            onClick={onViewResults}
+          >
+            View Results
+          </button>
+        )}
+      </section>
+    </>
   );
 }
 

@@ -7,6 +7,7 @@ import { useState, useEffect } from "react";
 import { loadDailyProgress, saveDailyProgress } from "../utils/dailyProgress";
 import { getLocalDate } from "../utils/date";
 import NewChallengeScreen from "./NewChallengeScreen";
+import ScreenLayout from "./ScreenLayout";
 
 function Game() {
   const [challengeDate, setChallengeDate] = useState(getLocalDate);
@@ -111,70 +112,51 @@ const onStartNewChallenge = () => {
   setPuzzleStatus("playing");
 };
 
-  // transition b/t home screen and playing screen
-  if (newChallengeAvailable && screen === "home") {
+   // Render the appropriate screen
   return (
-    <NewChallengeScreen
-      onStartNewChallenge={onStartNewChallenge}
-    />
+    <ScreenLayout>
+      {newChallengeAvailable && screen === "home" ? (
+        <NewChallengeScreen
+          onStartNewChallenge={onStartNewChallenge}
+        />
+      ) : screen === "home" ? (
+        <HomeScreen
+          categories={categories}
+          scores={scores}
+          allCategoriesComplete={allCategoriesComplete}
+          onSelectCategory={onSelectCategory}
+          onViewResults={onViewResults}
+        />
+      ) : screen === "results" ? (
+        <ResultsScreen
+          scores={scores}
+          totalScore={totalScore}
+          maxScore={maxScore}
+          correctAnswers={correctAnswers}
+          totalCategories={categories.length}
+          challengeDate={challengeDate}
+        />
+      ) : (
+        <PlayingScreen
+          puzzle={puzzle}
+          level={level}
+          setLevel={setLevel}
+          guess={guess}
+          setGuess={setGuess}
+          message={message}
+          setMessage={setMessage}
+          onNextPuzzle={onNextPuzzle}
+          score={score}
+          setScore={setScore}
+          onCorrectAnswer={onCorrectAnswer}
+          allCategoriesComplete={allCategoriesComplete}
+          puzzleStatus={puzzleStatus}
+          setPuzzleStatus={setPuzzleStatus}
+          onGiveUp={onGiveUp}
+        />
+      )}
+    </ScreenLayout>
   );
 }
-  
-  if (screen === "home") {
-  return (
-    <HomeScreen
-      categories={categories}
-      scores={scores}
-      allCategoriesComplete={allCategoriesComplete}
-      onSelectCategory={onSelectCategory}
-      onViewResults={onViewResults}
-    />
-  );
-}
-
-  if (screen === "results") {
-  return (
-    <ResultsScreen
-      scores={scores}
-      totalScore={totalScore}
-      maxScore={maxScore}
-      correctAnswers={correctAnswers}
-      totalCategories={categories.length}
-      challengeDate={challengeDate}
-    />
-  );
-}
-  
-  return (
-    <div
-    style={{
-      minHeight: "100vh",
-      display: "flex",
-      flexDirection: "column",
-      justifyContent: "center",
-      alignItems: "center",
-      fontFamily: "Arial, sans-serif",
-      gap: "20px",
-    }}
-  >
-    <PlayingScreen
-      puzzle={puzzle}
-      level={level}
-      setLevel={setLevel}
-      guess={guess}
-      setGuess={setGuess}
-      message={message}
-      setMessage={setMessage}
-      onNextPuzzle={onNextPuzzle}
-      score={score}
-      setScore={setScore}
-      onCorrectAnswer={onCorrectAnswer}
-      allCategoriesComplete={allCategoriesComplete}
-      puzzleStatus={puzzleStatus}
-      setPuzzleStatus={setPuzzleStatus}
-      onGiveUp={onGiveUp}
-    />
-  </div>
-);}
 
 export default Game;

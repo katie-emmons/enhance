@@ -52,74 +52,98 @@ function PlayingScreen({
   }
 };
 
-  return (
-  <>
-    <PixelatedImage
-      image={puzzle.image}
-      level={level}
-    />
+    return (
+    <div className="playing-screen">
+      <div className="puzzle-info">
+        <h3>{puzzle.category}</h3>
+        <span className="puzzle-score">
+          {score.toLocaleString()} pts
+        </span>
+      </div>
 
-    <p>Enhancement Level: {level}</p>
-    <p>Score: {score}</p>
+      <PixelatedImage
+        image={puzzle.image}
+        level={level}
+      />
 
-    <input
-  type="text"
-  placeholder="Who or what is this?"
-  value={guess}
-  onChange={(e) => setGuess(e.target.value)}
-  onKeyDown={(event) => {
-    if (event.key === "Enter") {
-      handleGuess();
-    }
-  }}
-  style={{
-    padding: "10px",
-    width: "250px",
-    fontSize: "16px",
-    borderRadius: "8px",
-    border: "1px solid #ccc",
-  }}
-/>
+      <div className="enhancement-indicator">
+        <div className="level-squares" aria-hidden="true">
+          {Array.from({ length: 5 }, (_, index) => (
+            <span
+              key={index}
+              className={`level-square ${
+                index < level ? "active" : ""
+              }`}
+            />
+          ))}
+        </div>
 
-    <div
-  style={{
-    display: "flex",
-    gap: "10px",
-  }}
->
-  <button
-  disabled={puzzleStatus !== "playing"}
-  onClick={handleGuess}
->
-  Guess
-</button>
-  {level < 5 && (
-  <button
-    disabled={puzzleStatus !== "playing"}
-    onClick={() => {
-      setLevel(level + 1);
-      setScore(score - 200);
-    }}
-  >
-    Enhance
-  </button>
-)}
-  {level === 5 && puzzleStatus === "playing" && (
-  <button onClick={onGiveUp}>
-    Give Up
-  </button>
-)}
-</div>
+        <p>Level {level} of 5</p>
+      </div>
 
-    <p>{message}</p>
+      <input
+        type="text"
+        placeholder="Who or what is this?"
+        value={guess}
+        onChange={(e) => setGuess(e.target.value)}
+        onKeyDown={(event) => {
+          if (event.key === "Enter") {
+            handleGuess();
+          }
+        }}
+        className="guess-input"
+      />
 
-    {puzzleStatus !== "playing" && (
-  <button onClick={onNextPuzzle}>
-    {allCategoriesComplete ? "View Results" : "Back to Categories"}
-  </button>
-)}
+      <div className="game-actions">
+        <button
+          className="button button-primary"
+          disabled={puzzleStatus !== "playing"}
+          onClick={handleGuess}
+        >
+          Guess
+        </button>
 
-  </>
-);
+        {level < 5 && (
+          <button
+            className="button button-secondary"
+            disabled={puzzleStatus !== "playing"}
+            onClick={() => {
+              setLevel(level + 1);
+              setScore(score - 200);
+            }}
+          >
+            Enhance
+          </button>
+        )}
+
+        {level === 5 && puzzleStatus === "playing" && (
+          <button
+            className="button button-secondary"
+            onClick={onGiveUp}
+          >
+            Give Up
+          </button>
+        )}
+      </div>
+
+      {message && (
+        <p className="guess-feedback" role="status">
+          {message}
+        </p>
+      )}
+
+      {puzzleStatus !== "playing" && (
+        <button
+          className="button button-primary"
+          onClick={onNextPuzzle}
+        >
+          {allCategoriesComplete
+            ? "View Results"
+            : "Back to Categories"}
+        </button>
+      )}
+    </div>
+  );
 }
+
 export default PlayingScreen;

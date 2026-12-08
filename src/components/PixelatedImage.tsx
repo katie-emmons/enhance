@@ -39,7 +39,25 @@ function PixelatedImage({ image, level }: PixelatedImageProps) {
       const tempCtx = tempCanvas.getContext("2d");
       if (!tempCtx) return;
 
-      tempCtx.drawImage(img, 0, 0, pixelSize, pixelSize);
+      const cropSize = Math.min(
+  img.naturalWidth,
+  img.naturalHeight
+);
+
+const cropX = (img.naturalWidth - cropSize) / 2;
+const cropY = (img.naturalHeight - cropSize) / 2;
+
+tempCtx.drawImage(
+  img,
+  cropX,
+  cropY,
+  cropSize,
+  cropSize,
+  0,
+  0,
+  pixelSize,
+  pixelSize
+);
 
       ctx.clearRect(0, 0, 300, 300);
 
@@ -68,17 +86,12 @@ function PixelatedImage({ image, level }: PixelatedImageProps) {
     };
   }, [image, level]);
 
-  if (level === 5) {
+    if (level === 5) {
     return (
       <img
         src={image}
         alt="Revealed puzzle"
-        style={{
-          width: 300,
-          height: 300,
-          objectFit: "cover",
-          borderRadius: 12,
-        }}
+        className="puzzle-image"
       />
     );
   }
@@ -88,11 +101,7 @@ function PixelatedImage({ image, level }: PixelatedImageProps) {
       ref={canvasRef}
       width={300}
       height={300}
-      style={{
-        width: 300,
-        height: 300,
-        borderRadius: 12,
-      }}
+      className="puzzle-image"
     />
   );
 }
