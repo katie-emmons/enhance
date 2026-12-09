@@ -354,3 +354,32 @@ canvas.puzzle-image {
     animation: none;
   }
 }
+
+/* Compact desktop layout */
+@media (min-width: 1024px) and (max-height: 900px) {
+  .screen-layout {
+    padding: 16px 0;
+    gap: 16px;
+  }
+
+  .game-header {
+    padding-bottom: 12px;
+  }
+
+  .screen-content {
+    gap: 14px;
+  }
+
+  .home-intro {
+    gap: 6px;
+  }
+
+  .daily-challenge {
+    padding-top: 12px;
+    gap: 12px;
+  }
+
+    .screen-content > .puzzle-image {
+    max-width: 280px;
+  }
+}
