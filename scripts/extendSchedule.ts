@@ -1,6 +1,7 @@
 import { puzzles } from "../src/data/puzzles.ts";
 import { schedule } from "../src/data/schedule.ts";
 import type { Puzzle } from "../src/data/puzzles.ts";
+import { writeFileSync } from "node:fs";
 
 const categories = ["Animals", "Landmarks", "Food"];
 
@@ -70,6 +71,71 @@ function getNextAvailableDate(): string {
   return addDays(cutoffDate, 1);
 }
 
+function generateNewChallenges(
+  shuffledPuzzles: Record<string, Puzzle[]>,
+  availableDays: number
+): Record<string, Record<string, number>> {
+  const newChallenges: Record<
+    string,
+    Record<string, number>
+  > = {};
+
+  const startDate = getNextAvailableDate();
+
+  for (let i = 0; i < availableDays; i++) {
+    const date = addDays(startDate, i);
+
+    newChallenges[date] = {};
+
+    for (const category of categories) {
+      newChallenges[date][category] =
+        shuffledPuzzles[category][i].id;
+    }
+  }
+
+  return newChallenges;
+}
+
+function saveSchedule(
+  newChallenges: Record<string, Record<string, number>>
+): void {
+  // Prevent existing challenges from being overwritten
+  for (const date of Object.keys(newChallenges)) {
+    if (Object.hasOwn(schedule, date)) {
+      throw new Error(
+        `A challenge already exists for ${date}`
+      );
+    }
+
+    if (date < getNextAvailableDate()) {
+      throw new Error(
+        `Cannot modify a protected date: ${date}`
+      );
+    }
+  }
+
+  // Combine existing and new challenges
+  const updatedSchedule = {
+    ...schedule,
+    ...newChallenges,
+  };
+
+  // Convert the schedule into TypeScript source code
+  const content =
+    "// Published dates must not be changed.\n" +
+    "// Append new dates at the end.\n\n" +
+    "export const schedule: Record<string, Record<string, number>> = " +
+    JSON.stringify(updatedSchedule, null, 2) +
+    ";\n";
+
+  // Save the updated schedule
+  writeFileSync(
+    new URL("../src/data/schedule.ts", import.meta.url),
+    content,
+    "utf8"
+  );
+}
+
 // Display available puzzles
 const unusedPuzzles = getUnusedPuzzles();
 
@@ -116,4 +182,36 @@ for (const category of categories) {
     category,
     shuffledPuzzles[category].map((puzzle) => puzzle.id)
   );
+}
+
+const newChallenges = generateNewChallenges(
+  shuffledPuzzles,
+  availableDays
+);
+
+console.log("\nProposed new challenges:");
+
+if (availableDays === 0) {
+  console.log("No new challenges to schedule.");
+} else {
+  console.table(newChallenges);
+}
+
+const shouldSave = process.argv.includes("--save");
+
+if (availableDays > 0) {
+  if (shouldSave) {
+    saveSchedule(newChallenges);
+
+    console.log(
+      `\nSuccessfully scheduled ${availableDays} new challenges.`
+    );
+
+    console.log("Existing challenges unchanged.");
+  } else {
+    console.log("\nPreview only. No changes saved.");
+    console.log(
+      "Run npm run extend-schedule -- --save to save."
+    );
+  }
 }
