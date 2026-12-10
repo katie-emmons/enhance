@@ -217,7 +217,7 @@ canvas.puzzle-image {
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 16px;
 }
 
 .results-heading {
@@ -234,19 +234,19 @@ canvas.puzzle-image {
 /* Results card */
 .results-card {
   width: 100%;
-  padding: 24px;
+  padding: 20px;
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 16px;
 }
 
 .category-result {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .category-result-heading {
@@ -273,7 +273,7 @@ canvas.puzzle-image {
 }
 
 .result-square {
-  aspect-ratio: 1 / 1;
+  height: 32px;
   border-radius: var(--radius-sm);
   background-color: var(--color-inactive);
 }
@@ -381,5 +381,63 @@ canvas.puzzle-image {
 
     .screen-content > .puzzle-image {
     max-width: 280px;
+  }
+}
+
+/* Compact mobile layout */
+@media (max-width: 767px) {
+  .screen-layout {
+    padding: 20px 0;
+    gap: 16px;
+  }
+
+  .game-header {
+    padding-bottom: 12px;
+  }
+
+  .screen-content {
+    gap: 14px;
+  }
+
+  .screen-content > .puzzle-image {
+    max-width: clamp(120px, calc(100svh - 490px), 360px);
+  }
+
+  .home-intro {
+    gap: 6px;
+  }
+
+  .daily-challenge {
+    padding-top: 12px;
+    gap: 12px;
+  }
+}
+
+/* Extra compact layout for shorter mobile screens */
+@media (max-width: 767px) and (max-height: 720px) {
+  .screen-layout {
+    padding: 12px 0;
+    gap: 12px;
+  }
+
+  .screen-content {
+    gap: 10px;
+  }
+
+  .game-header {
+    padding-bottom: 8px;
+  }
+
+  .home-intro p {
+    line-height: 1.5;
+  }
+
+  .daily-challenge {
+    padding-top: 10px;
+    gap: 10px;
+  }
+
+  .category-list {
+    gap: 8px;
   }
 }
