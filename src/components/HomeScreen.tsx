@@ -6,6 +6,7 @@ type HomeScreenProps = {
   onSelectCategory: (category: string) => void;
   allCategoriesComplete: boolean;
   onViewResults: () => void;
+  onViewCredits: () => void;
 };
 
 function HomeScreen({
@@ -14,6 +15,7 @@ function HomeScreen({
   allCategoriesComplete,
   onSelectCategory,
   onViewResults,
+  onViewCredits,
 }: HomeScreenProps) {
   return (
     <>
@@ -62,6 +64,12 @@ function HomeScreen({
           </button>
         )}
       </section>
+      <button
+  className="credits-link"
+  onClick={onViewCredits}
+>
+  Image Credits
+</button>
     </>
   );
 }

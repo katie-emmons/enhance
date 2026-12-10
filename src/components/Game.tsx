@@ -8,6 +8,7 @@ import { loadDailyProgress, saveDailyProgress } from "../utils/dailyProgress";
 import { getLocalDate } from "../utils/date";
 import NewChallengeScreen from "./NewChallengeScreen";
 import ScreenLayout from "./ScreenLayout";
+import ImageCreditsScreen from "./ImageCreditsScreen";
 
 function Game() {
   const [challengeDate, setChallengeDate] = useState(getLocalDate);
@@ -43,7 +44,15 @@ const newChallengeAvailable = currentDate !== challengeDate;
 ).length;
   const onViewResults = () => {
     setScreen("results");}
-  const categories = [...new Set(puzzles.map((puzzle) => puzzle.category))];
+  const onViewCredits = () => {
+  setScreen("credits");
+};
+
+const onBackToHome = () => {
+  setScreen("home");
+};
+  
+    const categories = [...new Set(puzzles.map((puzzle) => puzzle.category))];
   const maxScore = categories.length * 1000;
   const allCategoriesComplete = categories.every(
   (category) => scores[category] !== undefined);
@@ -126,6 +135,11 @@ const onStartNewChallenge = () => {
           allCategoriesComplete={allCategoriesComplete}
           onSelectCategory={onSelectCategory}
           onViewResults={onViewResults}
+          onViewCredits={onViewCredits}
+                />
+      ) : screen === "credits" ? (
+        <ImageCreditsScreen
+          onBack={onBackToHome}
         />
       ) : screen === "results" ? (
         <ResultsScreen
