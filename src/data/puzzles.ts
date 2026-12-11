@@ -4,6 +4,15 @@ export type Puzzle = {
   image: string;
   answer: string;
   acceptedAnswers?: string[];
+  attribution: {
+    author: string;
+    license: string;
+    licenseUrl: string;
+    sourceUrl: string;
+    creditText: string;
+    title?: string;
+    modifications?: string;
+  };
 };
 
 export const puzzles: Puzzle[] = [
@@ -12,6 +21,14 @@ export const puzzles: Puzzle[] = [
     category: "Animals",
     image: "/images/elephant.jpg",
     answer: "elephant",
+    attribution: {
+      author: "Charles J. Sharp",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:African_elephant_(Loxodonta_africana)_2.jpg",
+      creditText: "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 2,
@@ -19,6 +36,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/flamingos.jpg",
     answer: "flamingo",
     acceptedAnswers: ["flamingos", "flamingoes"],
+    attribution: {
+      author: "Christian Mehlführer, User:Chmehl",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:James_Flamingos_MC.jpg",
+      creditText: "Christian Mehlführer, User:Chmehl, CC BY 3.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 3,
@@ -26,6 +51,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/giraffe.jpeg",
     answer: "giraffe",
     acceptedAnswers: ["giraffes"],
+    attribution: {
+      author: "Luca Galuzzi (Lucag)",
+      license: "CC BY-SA 2.5",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Giraffe_Ithala_KZN_South_Africa_Luca_Galuzzi_2004.JPG",
+      creditText: "Luca Galuzzi (Lucag), CC BY-SA 2.5, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 4,
@@ -33,6 +66,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/orca.jpg",
     answer: "orca",
     acceptedAnswers: ["orcas", "killer whale", "killer whales", "whale"],
+    attribution: {
+      author: "Robert Pittman",
+      license: "Public domain",
+      licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping_(cropped).jpg",
+      creditText: "Robert Pittman, Public domain, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 5,
@@ -40,6 +81,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/panda.jpg",
     answer: "panda",
     acceptedAnswers: ["pandas", "giant panda", "giant pandas", "panda bear", "panda bears"],
+    attribution: {
+      author: "Benjamín Núñez González",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Ailuropoda_melanoleuca_en_el_Zoo_de_Madrid,_Espa%C3%B1a,_2017_17.jpg",
+      creditText: "Benjamín Núñez González, CC BY-SA 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 6,
@@ -47,6 +96,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/golden_gate_bridge.jpg",
     answer: "golden gate bridge",
     acceptedAnswers: ["the golden gate bridge", "golden gate"],
+    attribution: {
+      author: "Rich Niewiroski Jr.",
+      license: "CC BY 2.5",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.5/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:GoldenGateBridge-001.jpg",
+      creditText: "Rich Niewiroski Jr., CC BY 2.5, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 7,
@@ -54,13 +111,29 @@ export const puzzles: Puzzle[] = [
     image: "/images/machu_picchu.jpeg",
     answer: "machu picchu",
     acceptedAnswers: ["machu pichu"],
+    attribution: {
+      author: "Diego Delso",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG",
+      creditText: "Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 8,
     category: "Landmarks",
-    image: "/images/statue_of_liberty.jpeg",
+    image: "/images/statue_of_liberty.jpg",
     answer: "statue of liberty",
     acceptedAnswers: ["the statue of liberty", "lady liberty"],
+    attribution: {
+      author: "William Warby",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NY_(cropped).jpg",
+      creditText: "William Warby, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 9,
@@ -68,6 +141,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/taj_mahal.jpg",
     answer: "taj mahal",
     acceptedAnswers: ["the taj mahal"],
+    attribution: {
+      author: "© Vyacheslav Argenberg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Sunset.jpg",
+      creditText: "© Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 10,
@@ -75,6 +156,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/tour_eiffel.jpg",
     answer: "eiffel tower",
     acceptedAnswers: ["the eiffel tower", "tour eiffel"],
+    attribution: {
+      author: "William Crochot",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_-_20150801_13h38_(10610).jpg",
+      creditText: "William Crochot, CC-BY-SA 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 11,
@@ -82,12 +171,28 @@ export const puzzles: Puzzle[] = [
     image: "/images/strawberries.jpg",
     answer: "strawberries",
     acceptedAnswers: ["strawberry"],
+    attribution: {
+      author: "Brian Prechtel",
+      license: "Public domain",
+      licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Strawberries.jpg",
+      creditText: "Brian Prechtel, Public domain, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 12,
     category: "Food",
     image: "/images/pizza.jpg",
     answer: "pizza",
+    attribution: {
+      author: "Dale Cruse from San Francisco, CA, USA",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Pizza_(48835114221).jpg",
+      creditText: "Dale Cruse from San Francisco, CA, USA, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 13,
@@ -95,6 +200,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/watermelon.jpg",
     answer: "watermelon",
     acceptedAnswers: ["watermelons"],
+    attribution: {
+      author: "Harsha K R",
+      license: "CC BY-SA 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Sliced_Watermelon.jpg",
+      creditText: "Harsha K R, CC BY-SA 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 14,
@@ -102,6 +215,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/corn.jpg",
     answer: "corn",
     acceptedAnswers: ["corn on the cob", "sweet corn"],
+    attribution: {
+      author: "darwin Bell",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Corn_on_the_cob.jpg",
+      creditText: "darwin Bell, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 15,
@@ -109,6 +230,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/oranges.jpg",
     answer: "oranges",
     acceptedAnswers: ["orange"],
+    attribution: {
+      author: "Andrew Malone",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Oranges_(356298118).jpg",
+      creditText: "Andrew Malone, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 16,
@@ -116,6 +245,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/tiger.jpg",
     answer: "tiger",
     acceptedAnswers: ["tigers"],
+    attribution: {
+      author: "Steve Wilson",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Tiger_Face_(10971343685).jpg",
+      creditText: "Steve Wilson, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 17,
@@ -123,6 +260,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/puffin.jpg",
     answer: "puffin",
     acceptedAnswers: ["puffins"],
+    attribution: {
+      author: "Jakub Hałun",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Fratercula_arctica,_Borgarfj%C3%B6r%C3%B0ur_eystri,_Iceland,_20240717_1207_1970.jpg",
+      creditText: "Jakub Hałun, CC BY 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 18,
@@ -130,6 +275,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/bananas.jpg",
     answer: "banana",
     acceptedAnswers: ["bananas"],
+    attribution: {
+      author: "Brett Jordan",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Bananas_(48585009292).jpg",
+      creditText: "Brett Jordan, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 19,
@@ -137,6 +290,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/kiwi_fruit.jpg",
     answer: "kiwi",
     acceptedAnswers: ["kiwis", "kiwi fruit", "kiwifruit"],
+    attribution: {
+      author: "Justus Blümer from Deutschland",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Kiwi_(halbiert)_(6042946191).jpg",
+      creditText: "Justus Blümer from Deutschland, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 20,
@@ -144,6 +305,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/avocado.jpg",
     answer: "avocado",
     acceptedAnswers: ["avocados"],
+    attribution: {
+      author: "Personal Creations",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Avocado_cross_section_cut_pit_(27802865303).jpg",
+      creditText: "Personal Creations, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 21,
@@ -151,20 +320,44 @@ export const puzzles: Puzzle[] = [
     image: "/images/dragon_fruit.jpg",
     answer: "dragon fruit",
     acceptedAnswers: ["dragonfruit", "pitaya", "pitahaya"],
+    attribution: {
+      author: "Maja Dumat from Deutschland (Germany)",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Pitahaya_(Hylocereus_undatus).jpg",
+      creditText: "Maja Dumat from Deutschland (Germany), CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 22,
     category: "Food",
-    image: "/images/carrots.jpg",
+    image: "/images/carrots.jpeg",
     answer: "carrot",
     acceptedAnswers: ["carrots"],
+    attribution: {
+      author: "domdomegg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Carrots_at_Ljubljana_Central_Market.JPG",
+      creditText: "domdomegg, CC BY 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 23,
     category: "Food",
-    image: "/images/pumpkin.jpg",
+    image: "/images/pumpkins.jpeg",
     answer: "pumpkin",
     acceptedAnswers: ["pumpkins"],
+    attribution: {
+      author: "Matt Longmire",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:500px_photo_(233156695).jpeg",
+      creditText: "Matt Longmire, CC BY 3.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 24,
@@ -172,6 +365,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/cherries.jpg",
     answer: "cherries",
     acceptedAnswers: ["cherry"],
+    attribution: {
+      author: "spurekar",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Cherry_season_(48216568227).jpg",
+      creditText: "spurekar, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 25,
@@ -179,13 +380,29 @@ export const puzzles: Puzzle[] = [
     image: "/images/donut.jpg",
     answer: "donut",
     acceptedAnswers: ["donuts", "doughnut", "doughnuts"],
+    attribution: {
+      author: "Ryan Dickey",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Donut_(20947978454).jpg",
+      creditText: "Ryan Dickey, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 26,
     category: "Food",
-    image: "/images/pancakes.jpg",
+    image: "/images/pancakes.jpeg",
     answer: "pancakes",
     acceptedAnswers: ["pancake"],
+    attribution: {
+      author: "Anna",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Ricotta_Pancakes_(211739913).jpeg",
+      creditText: "Anna, CC BY 3.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 27,
@@ -193,12 +410,28 @@ export const puzzles: Puzzle[] = [
     image: "/images/fries.jpg",
     answer: "french fries",
     acceptedAnswers: ["fries", "chips", "french fry"],
+    attribution: {
+      author: "Cody and Maureen",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Fries_(3670229193).jpg",
+      creditText: "Cody and Maureen, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 28,
     category: "Food",
     image: "/images/sushi.jpg",
     answer: "sushi",
+    attribution: {
+      author: "Tim Reckmann from Hamm, Deutschland",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Sushi_(14744409778).jpg",
+      creditText: "Tim Reckmann from Hamm, Deutschland, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 29,
@@ -206,6 +439,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/ice_cream.jpg",
     answer: "ice cream",
     acceptedAnswers: ["icecream", "ice cream cone", "strawberry ice cream"],
+    attribution: {
+      author: "TheCulinaryGeek from Chicago, USA",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Strawberry_Ice_Cream_Cone_(5076899310).jpg",
+      creditText: "TheCulinaryGeek from Chicago, USA, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 30,
@@ -213,6 +454,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/zebra.jpg",
     answer: "zebra",
     acceptedAnswers: ["zebras"],
+    attribution: {
+      author: "Brian Snelson from Hockley, Essex, England",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Cape_Mountain_Zebra_and_Young.jpg",
+      creditText: "Brian Snelson from Hockley, Essex, England, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 31,
@@ -220,6 +469,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/penguin.jpg",
     answer: "penguin",
     acceptedAnswers: ["penguins"],
+    attribution: {
+      author: "Stanislav Stelmakhovich",
+      license: "CC0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Portrait_of_an_African_penguin_on_beach.jpg",
+      creditText: "Stanislav Stelmakhovich, CC0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 32,
@@ -227,6 +484,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/peacock.jpg",
     answer: "peacock",
     acceptedAnswers: ["peacocks", "peafowl"],
+    attribution: {
+      author: "Shino jacob koottanad",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Indian_peafowl_(Pavo_cristatus)_peafowl_dance.jpg",
+      creditText: "Shino jacob koottanad, CC BY-SA 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 33,
@@ -234,6 +499,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/kangaroo.jpg",
     answer: "kangaroo",
     acceptedAnswers: ["kangaroos"],
+    attribution: {
+      author: "Yi-Kai Tea",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Macropus_giganteus_335059334.jpg",
+      creditText: "Yi-Kai Tea, CC BY-SA 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 34,
@@ -241,6 +514,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/koala.jpg",
     answer: "koala",
     acceptedAnswers: ["koalas", "koala bear", "koala bears"],
+    attribution: {
+      author: "Thomas",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Koala_Bear.jpg",
+      creditText: "Thomas, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 35,
@@ -248,6 +529,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/polar_bear.jpg",
     answer: "polar bear",
     acceptedAnswers: ["polar bears"],
+    attribution: {
+      author: "Alun Williams333",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Arth_wen_Ursus_maritimus.jpg",
+      creditText: "Alun Williams333, CC BY-SA 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 36,
@@ -255,6 +544,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/gorilla.jpg",
     answer: "gorilla",
     acceptedAnswers: ["gorillas"],
+    attribution: {
+      author: "William Warby",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Gorilla_gorilla_gorilla,_London_Zoo_(1).jpg",
+      creditText: "William Warby, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 37,
@@ -262,6 +559,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/cheetah.jpg",
     answer: "cheetah",
     acceptedAnswers: ["cheetahs"],
+    attribution: {
+      author: "Charles J. Sharp",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg",
+      creditText: "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 38,
@@ -269,6 +574,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/sea_turtle.jpg",
     answer: "sea turtle",
     acceptedAnswers: ["sea turtles", "turtle", "turtles"],
+    attribution: {
+      author: "Brocken Inaglory",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Green_turtle_swimming_in_Kona_May_2010.jpg",
+      creditText: "Brocken Inaglory, CC BY-SA 3.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 39,
@@ -276,13 +589,29 @@ export const puzzles: Puzzle[] = [
     image: "/images/butterfly.jpg",
     answer: "butterfly",
     acceptedAnswers: ["butterflies"],
+    attribution: {
+      author: "Alias 0591 from the Netherlands",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Orange_tiger_butterfly_(11840219303).jpg",
+      creditText: "Alias 0591 from the Netherlands, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 40,
     category: "Animals",
-    image: "/images/fox.tif",
+    image: "/images/fox.jpg",
     answer: "fox",
     acceptedAnswers: ["foxes", "red fox", "red foxes"],
+    attribution: {
+      author: "Bouke ten Cate",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Rode_vos_-_red_fox_-_Vulpes_vulpes_6.tif",
+      creditText: "Bouke ten Cate, CC BY 4.0, via Wikimedia Commons",
+      modifications: "Converted from TIFF to JPEG. Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 41,
@@ -290,6 +619,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/toucan.jpg",
     answer: "toucan",
     acceptedAnswers: ["toucans"],
+    attribution: {
+      author: "Keenanhye",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Toucan_Closeup.jpg",
+      creditText: "Keenanhye, CC BY 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 42,
@@ -297,6 +634,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/big_ben.jpg",
     answer: "big ben",
     acceptedAnswers: ["big ben clock tower", "elizabeth tower"],
+    attribution: {
+      author: "Diliff",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Clock_Tower_-_Palace_of_Westminster,_London_-_May_2007.jpg",
+      creditText: "Diliff, CC BY-SA 3.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 43,
@@ -304,6 +649,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/colosseum.png",
     answer: "colosseum",
     acceptedAnswers: ["the colosseum", "coliseum", "roman colosseum", "rome colosseum"],
+    attribution: {
+      author: "unbekannt270",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Colosseum_2015.png",
+      creditText: "unbekannt270, CC BY 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 44,
@@ -311,6 +664,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/space_needle.jpg",
     answer: "space needle",
     acceptedAnswers: ["the space needle", "seattle space needle"],
+    attribution: {
+      author: "SEAotter206",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Space_Needle_up_close.jpg",
+      creditText: "SEAotter206, CC BY 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 45,
@@ -318,6 +679,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/sydney_opera_house.jpg",
     answer: "sydney opera house",
     acceptedAnswers: ["the sydney opera house"],
+    attribution: {
+      author: "David Stanley from Nanaimo, Canada",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_(32380040285).jpg",
+      creditText: "David Stanley from Nanaimo, Canada, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 46,
@@ -325,6 +694,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/mount_rushmore.jpg",
     answer: "mount rushmore",
     acceptedAnswers: ["mt rushmore", "rushmore"],
+    attribution: {
+      author: "Winkelvi",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Mount_Rushmore_Closeup_2017.jpg",
+      creditText: "Winkelvi, CC BY 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 47,
@@ -332,12 +709,28 @@ export const puzzles: Puzzle[] = [
     image: "/images/leaning_tower_of_pisa.jpg",
     answer: "leaning tower of pisa",
     acceptedAnswers: ["the leaning tower of pisa", "tower of pisa", "pisa tower"],
+    attribution: {
+      author: "PaestumPaestum",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Leaning_Tower_(Pisa)_in_April_2024.jpg",
+      creditText: "PaestumPaestum, CC BY 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 48,
     category: "Landmarks",
     image: "/images/stonehenge.jpg",
     answer: "stonehenge",
+    attribution: {
+      author: "garethwiscombe",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+      creditText: "garethwiscombe, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 49,
@@ -345,6 +738,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/hollywood_sign.jpg",
     answer: "hollywood sign",
     acceptedAnswers: ["the hollywood sign", "hollywood"],
+    attribution: {
+      author: "Flickr user: raindog808",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Hollywood_sign_354080327.jpg",
+      creditText: "Flickr user: raindog808, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 50,
@@ -352,6 +753,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/brandenburg_gate.jpeg",
     answer: "brandenburg gate",
     acceptedAnswers: ["the brandenburg gate", "brandenburger tor"],
+    attribution: {
+      author: "Pierre Selim Huard",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_(131402083).jpeg",
+      creditText: "Pierre Selim Huard, CC BY 3.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 51,
@@ -359,6 +768,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/mount_fuji.jpeg",
     answer: "mount fuji",
     acceptedAnswers: ["mt fuji", "fuji", "fujisan"],
+    attribution: {
+      author: "Midori",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_Sakura_Mount_Fuji_3.JPG",
+      creditText: "Midori, CC BY 3.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 52,
@@ -366,6 +783,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/great_wall_of_china.jpg",
     answer: "great wall of china",
     acceptedAnswers: ["the great wall of china", "great wall", "the great wall"],
+    attribution: {
+      author: "Peter Dowley from Dubai, United Arab Emirates",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_(2639612640).jpg",
+      creditText: "Peter Dowley from Dubai, United Arab Emirates, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 53,
@@ -373,6 +798,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/cow.jpg",
     answer: "cow",
     acceptedAnswers: ["cows", "cattle"],
+    attribution: {
+      author: "Trougnouf (Benoit Brummer)",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Cow_along_the_RAVeL_5_L38_in_Thimister-Clermont,_Belgium_(DSCF6054).jpg",
+      creditText: "Trougnouf (Benoit Brummer), CC BY 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 54,
@@ -380,6 +813,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/apple.jpg",
     answer: "apple",
     acceptedAnswers: ["apples", "red apple", "red apples"],
+    attribution: {
+      author: "Abhijit Tembhekar from Mumbai, India",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
+      creditText: "Abhijit Tembhekar from Mumbai, India, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 55,
@@ -387,6 +828,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/green_pepper.jpg",
     answer: "bell pepper",
     acceptedAnswers: ["bell peppers", "green pepper", "green peppers", "green bell pepper"],
+    attribution: {
+      author: "Sharunas Jurevic from Vilnius, Lithuania",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Green_Pepper_(5572058462).jpg",
+      creditText: "Sharunas Jurevic from Vilnius, Lithuania, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 56,
@@ -394,6 +843,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/tomato.jpeg",
     answer: "tomatoes",
     acceptedAnswers: ["tomato"],
+    attribution: {
+      author: "Rochellecarr",
+      license: "CC BY 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:The_First_Tomato_(92571527).jpeg",
+      creditText: "Rochellecarr, CC BY 3.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 57,
@@ -401,6 +858,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/niagra_falls.jpg",
     answer: "niagara falls",
     acceptedAnswers: ["niagra falls", "niagara waterfall"],
+    attribution: {
+      author: "Boris  Dzhingarov",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Niagra_Falls_-_Waterfalls_(9856069786).jpg",
+      creditText: "Boris  Dzhingarov, CC BY 2.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 58,
@@ -408,6 +873,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/petra.jpg",
     answer: "petra",
     acceptedAnswers: ["al khazneh", "al-khazneh", "the treasury at petra", "petra treasury"],
+    attribution: {
+      author: "© Vyacheslav Argenberg",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Al-Khazneh,_Petra,_Jordan.jpg",
+      creditText: "© Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 59,
@@ -415,6 +888,14 @@ export const puzzles: Puzzle[] = [
     image: "/images/grand_canyon.jpg",
     answer: "grand canyon",
     acceptedAnswers: ["the grand canyon"],
+    attribution: {
+      author: "Paul Fundenburg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://www.flickr.com/photos/47824692@N00/2614575323",
+      creditText: "Paul Fundenburg, CC BY 2.0, via Flickr",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
   {
     id: 60,
@@ -422,5 +903,13 @@ export const puzzles: Puzzle[] = [
     image: "/images/st_basils_cathedral.jpg",
     answer: "st. basil's cathedral",
     acceptedAnswers: ["saint basils cathedral", "st basil cathedral", "saint basil cathedral", "st basils"],
+    attribution: {
+      author: "verygreen",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      sourceUrl: "https://www.flickr.com/photos/29673072@N03/3334505382",
+      creditText: "verygreen, CC BY 2.0, via Flickr",
+      modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
+    },
   },
 ];
