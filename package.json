@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "extend-schedule": "node scripts/extendSchedule.ts"
+    "extend-schedule": "node scripts/extendSchedule.ts",
+    "validate-images": "node scripts/validateImages.ts"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.1",
