@@ -8,6 +8,8 @@ type ResultsScreenProps = {
   totalCategories: number;
   correctAnswers: number;
   challengeDate: string;
+  newChallengeAvailable: boolean;
+  onStartNewChallenge: () => void;
 };
 
 function ResultsScreen({
@@ -17,6 +19,8 @@ function ResultsScreen({
   totalCategories,
   correctAnswers,
   challengeDate,
+  newChallengeAvailable,
+  onStartNewChallenge,
 }: ResultsScreenProps) {
   const [shareMessage, setShareMessage] = useState("");
 
@@ -101,9 +105,24 @@ function ResultsScreen({
         </p>
       )}
 
-      <p className="results-footer">
-        Come back tomorrow for a new challenge.
-      </p>
+      {newChallengeAvailable ? (
+  <>
+    <button
+      className="button button-secondary"
+      onClick={onStartNewChallenge}
+    >
+      Play Today's Challenge
+    </button>
+
+    <p className="results-footer">
+      A new challenge is available!
+    </p>
+  </>
+) : (
+  <p className="results-footer">
+    Come back tomorrow for a new challenge.
+  </p>
+)}
     </div>
   );
 }

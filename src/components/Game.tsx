@@ -18,6 +18,7 @@ function Game() {
   const [guess, setGuess] = useState("");
   const [message, setMessage] = useState("");
   const [screen, setScreen] = useState("home");
+  const [challengeStarted, setChallengeStarted] = useState(false);
   const [currentPuzzle, setCurrentPuzzle] = useState(0);
   const puzzle = puzzles[currentPuzzle];
   const [score, setScore] = useState(1000);
@@ -25,7 +26,8 @@ function Game() {
   const [puzzleStatus, setPuzzleStatus] = useState<
   "playing" | "solved" | "gaveUp"
 >("playing");
-  useEffect(() => {
+  
+useEffect(() => {
   const checkDate = () => {
     setCurrentDate(getLocalDate());
   };
@@ -104,10 +106,11 @@ const onGiveUp = () => {
   setScore(1000);
   setScreen("playing");
   setPuzzleStatus("playing");
+  setChallengeStarted(true);
 };
 
 const onStartNewChallenge = () => {
-  const newDate = getLocalDate();
+  const newDate = currentDate;
 
   setScores(loadDailyProgress(newDate));
   setLevel(1);
@@ -119,12 +122,15 @@ const onStartNewChallenge = () => {
   setCurrentDate(newDate);
   setScreen("home");
   setPuzzleStatus("playing");
+  setChallengeStarted(false);
 };
 
    // Render the appropriate screen
   return (
     <ScreenLayout>
-      {newChallengeAvailable && screen === "home" ? (
+      {newChallengeAvailable &&
+  screen === "home" &&
+  (!challengeStarted || allCategoriesComplete) ? (
         <NewChallengeScreen
           onStartNewChallenge={onStartNewChallenge}
         />
@@ -149,6 +155,8 @@ const onStartNewChallenge = () => {
           correctAnswers={correctAnswers}
           totalCategories={categories.length}
           challengeDate={challengeDate}
+          newChallengeAvailable={newChallengeAvailable}
+          onStartNewChallenge={onStartNewChallenge}
         />
       ) : (
         <PlayingScreen
