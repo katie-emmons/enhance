@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "extend-schedule": "node scripts/extendSchedule.ts",
     "validate-images": "node scripts/validateImages.ts",
-    "generate-gallery": "node scripts/generateGallery.ts"
+    "generate-gallery": "node scripts/generateGallery.ts",
+    "verify-attribution": "node scripts/verifyAttribution.ts"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.1",

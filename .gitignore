@@ -28,3 +28,7 @@ dist-ssr
 
 # Image review gallery 
 /image-gallery.html
+
+# Image attribution report
+/attribution-report.json
+
