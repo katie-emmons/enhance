@@ -1,4 +1,5 @@
 import { puzzles } from "../data/puzzles";
+import ImageAttribution from "./ImageAttribution";
 
 type ImageCreditsScreenProps = {
   onBack: () => void;
@@ -20,41 +21,22 @@ function ImageCreditsScreen({
         who freely share their work.
       </p>
 
+      <p className="credits-intro">
+  Photographs are cropped as needed and progressively
+  pixelated during gameplay. Modified versions of images
+  licensed under Creative Commons Attribution-ShareAlike
+  are distributed under their respective original licenses.
+</p>
+
       {categories.map((category) => (
         <details key={category} className="credits-category">
           <summary>{category}</summary>
 
           <div className="credits-list">
-            {puzzles
-              .filter((puzzle) => puzzle.category === category)
-              .map((puzzle) => (
-                <div key={puzzle.id} className="credit-item">
-                  <p className="credit-text">
-                    {puzzle.attribution.creditText}
-                  </p>
-
-                  <div className="credit-links">
-                    <a
-                      href={puzzle.attribution.sourceUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Original image
-                    </a>
-
-                    <a
-                      href={puzzle.attribution.licenseUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {puzzle.attribution.license}
-                    </a>
-                  </div>
-
-                  <p className="credit-modifications">
-                    {puzzle.attribution.modifications}
-                  </p>
-                </div>
+            {puzzles.filter((puzzle) => puzzle.category === category).map((puzzle) => (
+                <div className="credit-item" key={puzzle.id}>
+  <ImageAttribution attribution={puzzle.attribution} />
+</div>
               ))}
           </div>
         </details>

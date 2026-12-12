@@ -2,6 +2,7 @@ import PixelatedImage from "./PixelatedImage";
 import type { Puzzle } from "../data/puzzles";
 import { isCorrectGuess } from "../utils/answerMatching";
 import { useState } from "react";
+import ImageAttribution from "./ImageAttribution";
 
 type PlayingScreenProps = {
   puzzle: Puzzle;
@@ -69,6 +70,12 @@ function PlayingScreen({
   image={puzzle.image}
   level={puzzleStatus === "solved" ? 5 : level}
 />
+{puzzleStatus !== "playing" && (
+  <ImageAttribution 
+  attribution={puzzle.attribution}
+  compact={true}
+  />
+)}
 
       <div className="enhancement-indicator">
         <div className="level-squares" aria-hidden="true">
