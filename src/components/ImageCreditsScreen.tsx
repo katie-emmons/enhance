@@ -28,6 +28,12 @@ function ImageCreditsScreen({
   are distributed under their respective original licenses.
 </p>
 
+<p className="credits-warning">
+  <strong>Spoiler warning:</strong> The image credits contain
+  photograph titles and links that may reveal answers to
+  current and future puzzles.
+</p>
+
       {categories.map((category) => (
         <details key={category} className="credits-category">
           <summary>{category}</summary>

@@ -558,3 +558,13 @@ canvas.puzzle-image {
   color: inherit;
   text-decoration: underline;
 }
+
+.credits-warning {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #666B62;
+  border: 1px solid #D7D9D0;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: left;
+}
