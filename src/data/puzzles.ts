@@ -972,4 +972,166 @@ export const puzzles: Puzzle[] = [
       modifications: "Displayed with a square crop as needed and progressively pixelated during gameplay.",
     },
   },
+  {
+    "id": 61,
+    "category": "Animals",
+    "image": "/images/meerkat.jpg",
+    "answer": "meerkat",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta)_with_3_young.jpg",
+      "creditText": "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Meerkat (Suricata suricatta) with 3 young",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 62,
+    "category": "Animals",
+    "image": "/images/squirrel.jpg",
+    "answer": "squirrel",
+    "acceptedAnswers": [
+      "grey squirrel",
+      "gray squirrel"
+    ],
+    "attribution": {
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grey_squirrel_(Sciurus_carolinensis)_02.jpg",
+      "creditText": "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Grey squirrel (Sciurus carolinensis) 02",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 63,
+    "category": "Animals",
+    "image": "/images/sheep.jpg",
+    "answer": "sheep",
+    "acceptedAnswers": [
+      "lamb",
+      "mountain sheep",
+      "mt sheep"
+    ],
+    "attribution": {
+      "author": "Basotxerri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stubai_-_Tiroler_Bergschaf_-BT-_01.jpg",
+      "creditText": "Basotxerri, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Stubai - Tiroler Bergschaf -BT- 01",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 64,
+    "category": "Food",
+    "image": "/images/patates.jpg",
+    "answer": "potatoes",
+    "acceptedAnswers": [
+      "potato"
+    ],
+    "attribution": {
+      "author": "Scott Bauer, USDA ARS",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+      "creditText": "Scott Bauer, USDA ARS, Public domain, via Wikimedia Commons",
+      "title": "Patates",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 65,
+    "category": "Food",
+    "image": "/images/zucchini.jpg",
+    "answer": "zucchini",
+    "acceptedAnswers": [
+      "summer squash",
+      "squash"
+    ],
+    "attribution": {
+      "author": "nociveglia from Appennino Emiliano, Italy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cucurbita_pepo_Summer_Squash_Yellow_and_Green_Zucchini_zucchine.jpg",
+      "creditText": "nociveglia from Appennino Emiliano, Italy, CC BY 2.0, via Wikimedia Commons",
+      "title": "Cucurbita pepo Summer Squash Yellow and Green Zucchini zucchine",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 66,
+    "category": "Food",
+    "image": "/images/green_beans.jpg",
+    "answer": "green beans",
+    "acceptedAnswers": [
+      "beans"
+    ],
+    "attribution": {
+      "author": "Undeka 11",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macro_of_Fresh_Green_Beans_Buncis.jpg",
+      "creditText": "Undeka 11, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Macro of Fresh Green Beans Buncis",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 67,
+    "category": "Landmarks",
+    "image": "/images/fontana_di_trevi.jpg",
+    "answer": "trevi fountain",
+    "acceptedAnswers": [
+      "trevi",
+      "fontana di trevi",
+      "la fontana di trevi"
+    ],
+    "attribution": {
+      "author": "Gary0078",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Fontana_di_Trevi_a_Roma.jpg",
+      "creditText": "Gary0078, CC0, via Wikimedia Commons",
+      "title": "La Fontana di Trevi a Roma",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 68,
+    "category": "Landmarks",
+    "image": "/images/CN_tower.jpg",
+    "answer": "cn tower",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CN_Tower,_Toronto,_Canada9.jpg",
+      "creditText": "Diego Delso, CC BY-SA 3.0, via Wikimedia Commons",
+      "title": "CN Tower, Toronto, Canada9",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 69,
+    "category": "Landmarks",
+    "image": "/images/london_eye.jpg",
+    "answer": "london eye",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Bob Collowan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_Eye_at_sunset_2013-07-19.jpg",
+      "creditText": "Bob Collowan, CC BY-SA 3.0, via Wikimedia Commons",
+      "title": "London Eye at sunset 2013-07-19",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
 ];

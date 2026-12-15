@@ -1,117 +1,23 @@
 import { writeFileSync } from "node:fs";
-import { puzzles } from "../src/data/puzzles.ts";
+import { puzzles, type Puzzle } from "../src/data/puzzles.ts";import {
+  normalize,
+  delay,
+  fetchMetadata,
+} from "./commonsMetadata.ts";
 
-type MetadataField = {
-  value: string;
+type AttributionReportEntry = {
+  id: number;
+  answer: string;
+  status: "matched" | "needs-review" | "manual-review" | "error";
+  existing: Puzzle["attribution"];
+  flags?: string[];
+  retrieved?: Awaited<ReturnType<typeof fetchMetadata>>;
+  reason?: string;
+  error?: string;
 };
-
-type ImageMetadata = Record<string, MetadataField>;
-
-type CommonsResponse = {
-  query?: {
-    pages?: {
-      title: string;
-      imageinfo?: {
-        extmetadata?: ImageMetadata;
-      }[];
-    }[];
-  };
-  error?: {
-    info: string;
-  };
-};
-
-function cleanText(value: string): string {
-  return value
-    .replace(/<[^>]*>/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function normalize(value: string): string {
-  return cleanText(value)
-    .normalize("NFKC")
-    .toLowerCase()
-    .replace(/©/g, "")
-    .replace(/[\s-]+/g, " ")
-    .trim();
-}
-
-function delay(ms: number): Promise<void> {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
-
-async function fetchMetadata(sourceUrl: string) {
-  const url = new URL(sourceUrl);
-
-  const filename = decodeURIComponent(
-    url.pathname.replace("/wiki/", "")
-  );
-
-  const params = new URLSearchParams({
-    action: "query",
-    titles: filename,
-    prop: "imageinfo",
-    iiprop: "extmetadata",
-    redirects: "1",
-    format: "json",
-    formatversion: "2",
-    maxlag: "5",
-  });
-
-  const response = await fetch(
-    `https://commons.wikimedia.org/w/api.php?${params}`,
-    {
-      headers: {
-        "User-Agent":
-          "EnhanceImageVerifier/1.0 (https://github.com/katie-emmons/enhance)",
-      },
-      signal: AbortSignal.timeout(30_000),
-    }
-  );
-
-  if (!response.ok) {
-    throw new Error(`HTTP error: ${response.status}`);
-  }
-
-  const data = (await response.json()) as CommonsResponse;
-
-  if (data.error) {
-    throw new Error(data.error.info);
-  }
-
-  const page = data.query?.pages?.[0];
-  const metadata = page?.imageinfo?.[0]?.extmetadata;
-
-  if (!metadata) {
-    throw new Error("No image metadata found");
-  }
-
-  return {
-    filePageTitle: page?.title ?? "",
-    title: cleanText(metadata.ObjectName?.value ?? ""),
-    author: cleanText(metadata.Artist?.value ?? ""),
-    license: cleanText(
-      metadata.LicenseShortName?.value ?? ""
-    ),
-    licenseUrl: metadata.LicenseUrl?.value ?? "",
-    credit: cleanText(metadata.Credit?.value ?? ""),
-    attribution: cleanText(
-      metadata.Attribution?.value ?? ""
-    ),
-    attributionRequired:
-      metadata.AttributionRequired?.value ?? "",
-    copyrightNotice: cleanText(
-      metadata.CopyrightNotice?.value ?? ""
-    ),
-    restrictions: cleanText(
-      metadata.Restrictions?.value ?? ""
-    ),
-  };
-}
 
 async function verifyAttribution() {
-  const report = [];
+  const report: AttributionReportEntry[] = [];
 
   let matched = 0;
   let needsReview = 0;
