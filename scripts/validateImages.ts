@@ -57,14 +57,27 @@ for (const puzzle of puzzles) {
 }
 
 // Check for missing attribution information
-const missingAttribution = puzzles.filter(
-  (puzzle) =>
-    !puzzle.attribution?.author?.trim() ||
-    !puzzle.attribution?.license?.trim() ||
-    !puzzle.attribution?.licenseUrl?.trim() ||
-    !puzzle.attribution?.sourceUrl?.trim() ||
-    !puzzle.attribution?.creditText?.trim()
-);
+const missingAttribution = puzzles.filter((puzzle) => {
+  const attribution = puzzle.attribution;
+
+  if (!attribution) return true;
+
+  const license = attribution.license?.trim() || "";
+
+  const isPublicDomain = /^Public domain$/i.test(license);
+  const isCC0 = /^CC0( 1\.0)?$/i.test(license);
+
+  const requiresAuthor = !isPublicDomain && !isCC0;
+  const requiresLicenseUrl = !isPublicDomain;
+
+  return (
+    (requiresAuthor && !attribution.author?.trim()) ||
+    !license ||
+    (requiresLicenseUrl && !attribution.licenseUrl?.trim()) ||
+    !attribution.sourceUrl?.trim() ||
+    !attribution.creditText?.trim()
+  );
+});
 
 // Display validation results
 console.log("\nEnhance Image Validation");

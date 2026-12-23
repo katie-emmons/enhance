@@ -222,6 +222,25 @@ try {
 
       console.log("Source:", sourceUrl);
 
+      // Review required credit for Free Art License images
+if (/^(FAL|Free Art License)( 1\.3)?$/i.test(
+  metadata.license.trim()
+)) {
+  const preferredCredit = await rl.question(
+    "Required author credit (Enter to keep existing): "
+  );
+
+  if (preferredCredit.trim()) {
+    metadata.author = preferredCredit.trim();
+    metadata.attribution = preferredCredit.trim();
+  }
+
+  console.log(
+    "Attribution to save:",
+    metadata.attribution || metadata.author
+  );
+}
+
       // Review attribution
       const approval = await rl.question(
         "\nApprove attribution? (y/N): "
@@ -310,12 +329,17 @@ const newPuzzles: Puzzle[] = reviewedPuzzles.map((reviewed) => {
     acceptedAnswers: reviewed.acceptedAnswers,
 
     attribution: {
-      author: metadata.author,
+      author: metadata.author || "",
       license: metadata.license,
       licenseUrl,
       sourceUrl: reviewed.sourceUrl,
-      creditText:
-        `${creditName}, ${metadata.license}, via Wikimedia Commons`,
+      creditText: [
+  creditName,
+  metadata.license,
+  "via Wikimedia Commons",
+]
+  .filter(Boolean)
+  .join(", "),
       title: metadata.title,
       modifications:
         "Displayed with a square crop as needed and progressively pixelated during gameplay.",
@@ -332,13 +356,20 @@ const importErrors: string[] = [];
 
 for (const puzzle of newPuzzles) {
   const attribution = puzzle.attribution;
+  const license = attribution.license.trim();
+
+  const isPublicDomain = /^Public domain$/i.test(license);
+  const isCC0 = /^CC0( 1\.0)?$/i.test(license);
+
+  const requiresAuthor = !isPublicDomain && !isCC0;
+  const requiresLicenseUrl = !isPublicDomain;
 
   if (
-    !attribution.author ||
-    !attribution.license ||
-    !attribution.licenseUrl ||
-    !attribution.sourceUrl ||
-    !attribution.creditText
+    (requiresAuthor && !attribution.author.trim()) ||
+    !license ||
+    (requiresLicenseUrl && !attribution.licenseUrl.trim()) ||
+    !attribution.sourceUrl.trim() ||
+    !attribution.creditText.trim()
   ) {
     importErrors.push(
       `Puzzle ${puzzle.id}: Incomplete attribution`
@@ -346,9 +377,9 @@ for (const puzzle of newPuzzles) {
   }
 
   const allowedLicense =
-    /^(CC BY(-SA)? \d+\.\d+|CC0( 1\.0)?|Public domain)$/i;
+    /^(CC BY(-SA)? \d+\.\d+|CC0( 1\.0)?|Public domain|FAL( 1\.3)?|Free Art License( 1\.3)?)$/i;
 
-  if (!allowedLicense.test(attribution.license.trim())) {
+  if (!allowedLicense.test(license)) {
     importErrors.push(
       `Puzzle ${puzzle.id}: License requires manual review`
     );
