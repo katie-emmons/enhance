@@ -116,5 +116,40 @@ export const schedule: Record<string, Record<string, number>> = {
     "Animals": 62,
     "Landmarks": 69,
     "Food": 66
+  },
+  "2027-01-02": {
+    "Animals": 75,
+    "Landmarks": 94,
+    "Food": 90
+  },
+  "2027-01-03": {
+    "Animals": 80,
+    "Landmarks": 95,
+    "Food": 86
+  },
+  "2027-01-04": {
+    "Animals": 76,
+    "Landmarks": 92,
+    "Food": 81
+  },
+  "2027-01-05": {
+    "Animals": 71,
+    "Landmarks": 96,
+    "Food": 84
+  },
+  "2027-01-06": {
+    "Animals": 72,
+    "Landmarks": 93,
+    "Food": 89
+  },
+  "2027-01-07": {
+    "Animals": 79,
+    "Landmarks": 97,
+    "Food": 88
+  },
+  "2027-01-08": {
+    "Animals": 77,
+    "Landmarks": 91,
+    "Food": 87
   }
 };

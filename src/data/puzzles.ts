@@ -1134,4 +1134,484 @@ export const puzzles: Puzzle[] = [
       "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
     }
   },
+  {
+    "id": 70,
+    "category": "Animals",
+    "image": "/images/lion.jpg",
+    "answer": "lion",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "John Torcasio",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_lion.jpg",
+      "creditText": "John Torcasio, CC BY-SA 3.0, via Wikimedia Commons",
+      "title": "Male lion",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 71,
+    "category": "Animals",
+    "image": "/images/rhino.jpg",
+    "answer": "rhinoceros",
+    "acceptedAnswers": [
+      "rhino"
+    ],
+    "attribution": {
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_05.jpg",
+      "creditText": "Tisha Mukherjee, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Indian rhinoceros in Kaziranga National Park March 2025 by Tisha Mukherjee 05",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 72,
+    "category": "Animals",
+    "image": "/images/chameleon.jpg",
+    "answer": "chameleon",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg",
+      "creditText": "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Panther chameleon (Furcifer pardalis) male Nosy Be",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 73,
+    "category": "Animals",
+    "image": "/images/owl.jpg",
+    "answer": "owl",
+    "acceptedAnswers": [
+      "barn owl"
+    ],
+    "attribution": {
+      "author": "Kev747 at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barn_owl.jpg",
+      "creditText": "Kev747 at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+      "title": "Barn owl",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 74,
+    "category": "Animals",
+    "image": "/images/sea_otter.jpg",
+    "answer": "otter",
+    "acceptedAnswers": [
+      "sea otter"
+    ],
+    "attribution": {
+      "author": "Paxson Woelber",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sea_Otter._Little_Tutka_Bay,_Alaska.jpg",
+      "creditText": "Paxson Woelber, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Sea Otter. Little Tutka Bay, Alaska",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 75,
+    "category": "Animals",
+    "image": "/images/frog.jpg",
+    "answer": "frog",
+    "acceptedAnswers": [
+      "tree frog"
+    ],
+    "attribution": {
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-lipped_tree_frog_(Nyctimystes_infrafrenatus)_Daintree.jpg",
+      "creditText": "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "White-lipped tree frog (Nyctimystes infrafrenatus) Daintree",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 76,
+    "category": "Animals",
+    "image": "/images/hippo.jpg",
+    "answer": "hippo",
+    "acceptedAnswers": [
+      "hippopotamus"
+    ],
+    "attribution": {
+      "author": "A.Savin, Wikipedia",
+      "license": "FAL",
+      "licenseUrl": "http://artlibre.org/licence/lal/en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ET_Amhara_asv2018-02_img068_Lake_Tana_at_Bahir_Dar.jpg",
+      "creditText": "A.Savin, Wikipedia, FAL, via Wikimedia Commons",
+      "title": "ET Amhara asv2018-02 img068 Lake Tana at Bahir Dar",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 77,
+    "category": "Animals",
+    "image": "/images/ladybug.jpg",
+    "answer": "ladybug",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ladybug.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ladybug.jpg",
+      "creditText": "Public domain, via Wikimedia Commons",
+      "title": "Ladybug",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 78,
+    "category": "Animals",
+    "image": "/images/sloth.jpg",
+    "answer": "sloth",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Stefan Laube ( Tauchgurke )",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bradypus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bradypus.jpg",
+      "creditText": "Stefan Laube ( Tauchgurke ), Public domain, via Wikimedia Commons",
+      "title": "Bradypus",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 79,
+    "category": "Animals",
+    "image": "/images/bald_eagle.jpg",
+    "answer": "bald eagle",
+    "acceptedAnswers": [
+      "y"
+    ],
+    "attribution": {
+      "author": "Martin Falbisoner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_Head_sq.jpg",
+      "creditText": "Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons",
+      "title": "Bald Eagle Head sq",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 80,
+    "category": "Animals",
+    "image": "/images/racoon.jpg",
+    "answer": "racoon",
+    "acceptedAnswers": [
+      "y"
+    ],
+    "attribution": {
+      "author": "GoToVan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Racoon_@_Stanley_Park_(7338482342).jpg",
+      "creditText": "GoToVan, CC BY 2.0, via Wikimedia Commons",
+      "title": "Racoon @ Stanley Park (7338482342)",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 81,
+    "category": "Food",
+    "image": "/images/burger.jpg",
+    "answer": "hamburger",
+    "acceptedAnswers": [
+      "burger",
+      "cheeseburger"
+    ],
+    "attribution": {
+      "author": "Mosa Meat",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cultivated_hamburger,_2013.jpg",
+      "creditText": "Mosa Meat, CC BY 4.0, via Wikimedia Commons",
+      "title": "Cultivated hamburger, 2013",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 82,
+    "category": "Food",
+    "image": "/images/croissant.jpg",
+    "answer": "croissant",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Herry Wibisono ( herryway )",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Croissants_au_beurre_(18953292873).jpg",
+      "creditText": "Herry Wibisono ( herryway ), CC0, via Wikimedia Commons",
+      "title": "Croissants au beurre (18953292873)",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 83,
+    "category": "Food",
+    "image": "/images/tacos.jpg",
+    "answer": "tacos",
+    "acceptedAnswers": [
+      "taco"
+    ],
+    "attribution": {
+      "author": "Bex Walton",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tacos_from_Tacos_Padre.jpg",
+      "creditText": "Bex Walton, CC BY 2.0, via Wikimedia Commons",
+      "title": "Tacos from Tacos Padre",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 84,
+    "category": "Food",
+    "image": "/images/waffle.jpg",
+    "answer": "waffle",
+    "acceptedAnswers": [
+      "belgian waffle"
+    ],
+    "attribution": {
+      "author": "Ronnie Liew",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waffle_with_cream_and_sugar.jpg",
+      "creditText": "Ronnie Liew, CC BY 2.0, via Wikimedia Commons",
+      "title": "Waffle with cream and sugar",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 85,
+    "category": "Food",
+    "image": "/images/pretzel.jpeg",
+    "answer": "pretzel",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Arnaud 25",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bretzel_03.JPG",
+      "creditText": "Arnaud 25, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Bretzel 03",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 86,
+    "category": "Food",
+    "image": "/images/popcorn.jpeg",
+    "answer": "popcorn",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Vikiçizer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patlam%C4%B1%C5%9F_m%C4%B1s%C4%B1r.JPG",
+      "creditText": "Vikiçizer, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Patlamış mısır",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 87,
+    "category": "Food",
+    "image": "/images/broccoli.jpg",
+    "answer": "broccoli",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Steffen Bauer SaatPilot",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var._italica_Calabrese_(broccoli),_view_2_(SaatPilot).jpg",
+      "creditText": "Steffen Bauer Saatpilot.de, CC BY 4.0, via Wikimedia Commons",
+      "title": "Brassica oleracea var. italica Calabrese (broccoli), view 2 (SaatPilot)",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 88,
+    "category": "Food",
+    "image": "/images/cupcake.jpg",
+    "answer": "cupcake",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Clever Cupcakes from Montreal, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cran-Raspberry_Cupcake_(4357512712).jpg",
+      "creditText": "Clever Cupcakes from Montreal, Canada, CC BY 2.0, via Wikimedia Commons",
+      "title": "Cran-Raspberry Cupcake (4357512712)",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 89,
+    "category": "Food",
+    "image": "/images/cinnamon_rolls.jpg",
+    "answer": "cinnamon rolls",
+    "acceptedAnswers": [
+      "cinnamon roll"
+    ],
+    "attribution": {
+      "author": "Whodunit1978",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamon_Rolls.png",
+      "creditText": "Whodunit1978, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Cinnamon Rolls",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 90,
+    "category": "Food",
+    "image": "/images/pomegranate.jpeg",
+    "answer": "pomegranate",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Augustus Binu / instagram",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pomegranate_DSW.JPG",
+      "creditText": "Augustus Binu, CC BY-SA 3.0, via Wikimedia Commons",
+      "title": "Pomegranate DSW",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 91,
+    "category": "Landmarks",
+    "image": "/images/pyramids_of_giza.jpg",
+    "answer": "pyramids of giza",
+    "acceptedAnswers": [
+      "great pyramids",
+      "giza",
+      "the great pyramids of giza"
+    ],
+    "attribution": {
+      "author": "Chloekwak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Pyramids_of_Giza_in_Egypt.jpg",
+      "creditText": "Chloekwak, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "The Pyramids of Giza in Egypt",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 92,
+    "category": "Landmarks",
+    "image": "/images/christ_the_redeemer.jpg",
+    "answer": "christ the redeemer",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "PLBechly",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_2.jpg",
+      "creditText": "PLBechly, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Christ the Redeemer 2",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 93,
+    "category": "Landmarks",
+    "image": "/images/moai.jpg",
+    "answer": "moai",
+    "acceptedAnswers": [
+      "easter island"
+    ],
+    "attribution": {
+      "author": "Aurbina",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Moai_Rano_raraku.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moai_Rano_raraku.jpg",
+      "creditText": "Aurbina, Public domain, via Wikimedia Commons",
+      "title": "Moai Rano raraku",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 94,
+    "category": "Landmarks",
+    "image": "/images/angkor_wat.jpg",
+    "answer": "angkor wat",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20171126_Angkor_Wat_4712_DxO.jpg",
+      "creditText": "Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "20171126 Angkor Wat 4712 DxO",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 95,
+    "category": "Landmarks",
+    "image": "/images/tower_bridge.jpeg",
+    "answer": "tower bridge",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puente_de_la_Torre,_Londres,_Inglaterra,_2014-08-11,_DD_092.JPG",
+      "creditText": "Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
+      "title": "Puente de la Torre, Londres, Inglaterra, 2014-08-11, DD 092",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 96,
+    "category": "Landmarks",
+    "image": "/images/mt_everest.jpg",
+    "answer": "mount everest",
+    "acceptedAnswers": [
+      "mt everest",
+      "everest"
+    ],
+    "attribution": {
+      "author": "Photo by Pavel Novak",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everest_kalapatthar_crop.jpg",
+      "creditText": "Photo by Pavel Novak, CC BY-SA 2.5, via Wikimedia Commons",
+      "title": "Everest kalapatthar crop",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
+  {
+    "id": 97,
+    "category": "Landmarks",
+    "image": "/images/half_dome.jpg",
+    "answer": "half dome",
+    "acceptedAnswers": [],
+    "attribution": {
+      "author": "Diliff",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Half_Dome_from_Glacier_Point,_Yosemite_NP_-_Diliff.jpg",
+      "creditText": "Diliff, CC BY-SA 3.0, via Wikimedia Commons",
+      "title": "Half Dome from Glacier Point, Yosemite NP - Diliff",
+      "modifications": "Displayed with a square crop as needed and progressively pixelated during gameplay."
+    }
+  },
 ];
