@@ -96,14 +96,15 @@ function ResultsScreen({
         className="button button-primary"
         onClick={handleShare}
       >
-        Share Results
+        {shareMessage === "Copied to clipboard!"
+  ? "Copied to Clipboard"
+  : "Share Results"}
       </button>
 
-      {shareMessage && (
-        <p className="share-message" role="status">
-          {shareMessage}
-        </p>
-      )}
+      {shareMessage &&
+  shareMessage !== "Copied to clipboard!" && (
+    <p role="status">{shareMessage}</p>
+  )}
 
       {newChallengeAvailable ? (
   <>

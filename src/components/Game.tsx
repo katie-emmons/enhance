@@ -67,10 +67,23 @@ const onBackToHome = () => {
     setPuzzleStatus("playing");
 
   if (allCategoriesComplete) {
-    setScreen("results");
-  } else {
-    setScreen("home");
+  setScreen("results");
+} else {
+  const currentIndex = categories.indexOf(puzzle.category);
+
+  const orderedCategories = [
+    ...categories.slice(currentIndex + 1),
+    ...categories.slice(0, currentIndex + 1),
+  ];
+
+  const nextCategory = orderedCategories.find(
+    (category) => scores[category] === undefined
+  );
+
+  if (nextCategory) {
+    onSelectCategory(nextCategory);
   }
+}
 };
     
 const recordPuzzleResult = (points: number) => {

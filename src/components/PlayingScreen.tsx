@@ -162,7 +162,7 @@ function PlayingScreen({
         >
           {allCategoriesComplete
             ? "View Results"
-            : "Back to Categories"}
+            : "Next Category"}
         </button>
       )}
 </div>
